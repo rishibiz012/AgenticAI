@@ -1,0 +1,2 @@
+# AgenticAI
+AgenticAi Course Practice
